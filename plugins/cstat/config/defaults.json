@@ -1,0 +1,14 @@
+{
+  "layout": "default",
+  "display": {
+    "showEnv": true,
+    "showContext": true,
+    "showUsage": true,
+    "showPwd": true
+  },
+  "plan": "Max",
+  "limits": {
+    "5h_messages": 250,
+    "weekly_messages": 4500
+  }
+}
