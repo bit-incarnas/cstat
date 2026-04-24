@@ -1,5 +1,6 @@
 {
   "name": "cstat",
+  "version": "1.0.0",
   "description": "Live usage metrics in Claude Code's status line - tracks context window, messages, tokens, and session duration for Claude Max subscriptions",
   "author": {
     "name": "bit-incarnas"
